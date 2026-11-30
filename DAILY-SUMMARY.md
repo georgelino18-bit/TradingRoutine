@@ -24,3 +24,7 @@ Grade: D
 ---
 ## 2026-10-29 17:12 UTC (fallback — curl network error)
 MIDDAY 2026-10-29: Alpaca API still blocked (egress proxy 403 on paper-api.alpaca.markets). Cannot pull positions/orders. No trades possible. Action required: whitelist Alpaca paper API in cloud session network policy.
+
+---
+## 2026-11-30 11:15 UTC (fallback — curl network error)
+2026-11-30 pre-market: HOLD. SPX futs +0.5% @ 7342, VIX 23.81, WTI 3. NVDA CEO testimony binary — avoid. API still 403 — URGENT: whitelist paper-api.alpaca.markets
