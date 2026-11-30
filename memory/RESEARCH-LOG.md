@@ -235,3 +235,54 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-11-30 — Pre-market Research
+
+### Account
+- Equity: UNAVAILABLE — Alpaca API egress 403 (paper-api.alpaca.markets blocked; persistent since 2026-05-14)
+- Cash: UNKNOWN (~$100,000 baseline; no confirmed fills since launch)
+- Buying power: UNKNOWN
+- Daytrade count: UNKNOWN
+- Positions: UNKNOWN (SLB order submitted 2026-05-15 unconfirmed; last known state 0 positions)
+- Note: API fallback WebSearch used for all market data
+
+### Market Context
+- WTI: ~$83/bbl (Nov 27 close); Brent: ~$91–95/bbl
+- S&P 500 futures: ~7,342–7,349, +0.5% premarket; last close 7,297. Best weekly gain since Apr 2025 (+5.6% last week)
+- VIX: ~23.81 (falling from 30+ on Nov 29; 52-wk range 13.38–40.03) — elevated but de-escalating
+- Key catalysts:
+  - NVDA CEO Jensen Huang congressional testimony (closed-door today; public Senate hearing Thu) — chip diversion to China probe; stock down from $243 → ~$150 (death cross formed)
+  - AI sector rebound driving pre-market gains; Nasdaq futures +300pts
+  - Friday Dec 4: US November jobs report (consensus ~87.5k, unemployment 4.1%)
+  - FOMC Dec 8–9: prior rate held at 3.75–4.00%; market pricing quarter-point hike
+  - WTI recovering above $83.50 amid Middle East tensions; OPEC+ delays 2027 production decision
+  - BOJ Ueda speech today; USD/JPY near 160 — yen weakness / carry trade risk
+- Earnings before open: Minimal (Chagee CGON, NAT, HMR, BOSC — no market-movers)
+- Earnings after close: Rubrik (RBRK) — implied ±13.8% move
+- Economic calendar today (Nov 30): German Prelim CPI (07:29 UTC), Canada GDP (13:30 UTC), BOJ Ueda speech; NO major US releases today
+- Key week ahead: JOLTS Tue, ADP Wed, Claims Thu, NFP Fri Dec 4; CPI Dec 10; FOMC Dec 9
+
+### Sector Momentum (YTD 2026)
+- Leaders: Energy +38–42% (structural bid: Middle East, OPEC+ delay), Info Tech +~34%
+- Mid: Consumer Staples +21%, Health Care +20%
+- Laggards: Communication Services -10%, Financials -8%
+- S&P 500 overall +6.6% YTD
+
+### Trade Ideas
+1. **NVDA** — AVOID until congressional testimony resolves. CEO under national security probe; death cross formed; stock ~$150 (-38% from ATH, -38% from $243 Oct high). Binary event: if cleared by Congress with no sanctions → potential gap fill toward $180–200. If sanctions/export ban → further downside. R:R unquantifiable ahead of binary. WAIT — monitor Thu public testimony outcome.
+2. **XLE / Energy names (SLB, HAL, XOM)** — Energy still #1 sector YTD. WTI recovering above $83 with Middle East tensions; OPEC+ delaying output ramp. SLB order from May remains unconfirmed (API blocked). Cannot enter new positions without account verification. BLOCKED — resolve API access first.
+3. **MRVL / AI semis (non-NVDA)** — AI rebound trade; Marvell mentioned in premarket movers alongside NVDA. Sector momentum intact. Requires account confirmation before any entry.
+
+### Risk Factors
+- Alpaca API inaccessible (403) — cannot place orders, verify fills, or manage stops; CRITICAL blocker
+- NVDA congressional testimony = binary; broad tech volatile
+- VIX at 23.81 — not panic territory but above 20; elevated risk
+- FOMC Dec 9 likely hike = headwind for growth/tech if confirmed
+- Jobs report Dec 4 = potential volatility catalyst
+- USD/JPY 160 = yen carry unwind risk if BOJ signals hawkishness
+- OPEC+ production delay = inflationary for energy; cuts both ways for equities
+
+### Decision
+**HOLD** — API access remains blocked; cannot confirm account state, positions, or place any orders. Even if API were accessible, no compelling entry today: NVDA is a binary avoid pre-testimony; energy names require account verification; VIX and upcoming macro (NFP, FOMC) argue for patience. Default rule: patience > activity. Re-evaluate Thursday post-Huang testimony and Friday post-NFP.
