@@ -235,3 +235,66 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-01 — Pre-Market Research
+
+### Account Snapshot
+- Equity: UNAVAILABLE — Alpaca API 403 (egress proxy block persists since 2026-05-14)
+- Cash/Positions/Orders: UNKNOWN — cannot retrieve
+- Last known state: SLB 340sh market buy order ID `6c529f05-19c5-4078-ba9d-9fb42bc7ee15` submitted 2026-05-15 — fill NEVER confirmed; trailing stop NEVER confirmed placed
+- **CRITICAL:** Account state unknown for 7+ months. Manual intervention required.
+- Perplexity API: ALSO BLOCKED (403) — all research via WebSearch fallback
+
+### Market Context
+- **Oil:** WTI ~$83–84 | Brent ~$89–96 (source spread); Hormuz attack reports pushing Brent above $92
+- **S&P 500:** Futures +0.3–0.45% premarket; prior close 7,344.73 (Nov closed -3.1%, 3rd losing month)
+- **VIX:** ~21.96, down ~1.85 pts on the day; prior close 23.00; Nov 20 high was 35.89 (elevated regime still)
+- **Rates:** 10-yr yield up 3bps; Dec 8-9 FOMC rate hike ~fully priced per CME FedWatch
+- **Drivers:** AI rebound (Alphabet +7.3% on SpaceX/computing demand), chipmaker recovery (MU +4%), oil on Hormuz tensions, USD pressure
+
+### Today's Catalysts
+- **10:00 AM ET:** ISM Manufacturing PMI (est. 55.0–55.2 vs. prior 55.5)
+- **10:00 AM ET:** JOLTS October job openings (est. 7.425M)
+- **Earnings BMO:** CPRT (est. EPS $0.397, rev $1.18B), NIO (Q3)
+- **Earnings AMC:** MRVL (est. EPS $1.10, rev $3.15B — AI chip bellwether), OKTA, MDB
+- **FOMC:** Dec 8-9 decision; Fed in blackout — no guidance this week
+- **Geopolitical:** Strait of Hormuz attacks ongoing; Nvidia CEO Jensen Huang faces Senate hearing today
+
+### Sector Momentum (YTD 2026)
+| Sector | YTD | Trend |
+|--------|-----|-------|
+| Energy (XLE) | +38–39% | LEADING — oil prices + Hormuz premium |
+| Materials | +15.9% | Fading (3-mo: +3.1%) |
+| Info Tech | +3.9% | Recovered from -10% trough but lagging |
+| Comm Services | -9.7% to -14.3% | WEAKEST |
+| Consumer Disc | -5.2% | Negative |
+| S&P 500 SPY | ~+2–7% | Choppy (3 losing months Nov) |
+
+### SLB Position Check
+- SLB last price: ~$47–52 range (Jul 2026 data point); no Dec 2026 specific price found
+- Thesis still intact: energy sector #1 YTD, WTI elevated, Hormuz premium intact
+- Major concern: order/stop fill unknown; without Alpaca API access cannot confirm position or stop
+- Analyst consensus: Strong Buy / Buy (18 analysts, 3-month window)
+
+### Trade Ideas
+1. **SLB (Confirm existing)** — Energy oilfield services. Hormuz attacks reinforce oil floor. IF position confirmed filled, verify 10% trailing stop. Target $63–71 (R:R 1.8–2.9:1). No action until API accessible.
+2. **MRVL (Watch post-close)** — Reports AMC tonight. Estimates EPS $1.10, rev $3.15B. AI chip demand; if beats, potential gap-up entry tomorrow morning. Sector: Info Tech (recovering). Entry only if data center AI narrative confirmed in call. Stop -10% from entry, target +20–25%.
+3. **XOM or CVX (New energy)** — Hormuz premium + Energy sector dominance. Only if SLB fills confirmed and <5 total positions. Max 20% allocation. Wait for intraday confirmation post-ISM.
+
+### Risk Factors
+- VIX still elevated at 22 (above 20 = choppy regime; prefer wider stops or smaller size)
+- 3 consecutive losing months on S&P 500 — broad market correction risk
+- Fed hike Dec 9 nearly priced in; any hawkish surprise = rate-sensitive selloff
+- Hormuz escalation could spike oil but also trigger risk-off rotation
+- Account state completely unknown — no confirmed positions, no confirmed stops
+- PDT/cash unknown; cannot size or enter any new trades until API restored
+
+### Decision
+**HOLD — NO NEW TRADES**
+- Cannot access account; positions and stops unconfirmed
+- Persistent egress proxy blockage (403) on paper-api.alpaca.markets AND api.clickup.com AND api.perplexity.ai since 2026-05-14
+- All research via WebSearch fallback (noted)
+- Watchlist for tomorrow: MRVL post-earnings reaction, ISM PMI data at 10AM
+- **URGENT:** Network allowlist update required before any trading can occur
