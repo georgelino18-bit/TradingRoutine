@@ -54,3 +54,14 @@ No `.env` file found in project root. API credentials unavailable; stop placemen
 - data.alpaca.markets
 - api.clickup.com
 - api.perplexity.ai
+
+---
+
+## 2026-12-01 — EOD Snapshot (Day ~144, Tuesday)
+**Portfolio:** N/A | **Cash:** N/A | **Day P&L:** N/A | **Phase P&L:** N/A
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Alpaca API (paper-api.alpaca.markets) still returning HTTP 403 via egress proxy — persistent block since 2026-05-14 (~144 trading days). ClickUp API also blocked. No live equity, position, or order data can be retrieved. Last confirmed state remains Day 0: $100,000 cash, 0 positions. SLB market order placed 2026-05-15 remains unconfirmed. Challenge cannot progress until cloud session network policy whitelists paper-api.alpaca.markets, data.alpaca.markets, api.clickup.com, and api.perplexity.ai.
