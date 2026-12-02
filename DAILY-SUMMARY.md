@@ -24,3 +24,7 @@ Grade: D
 ---
 ## 2026-10-29 17:12 UTC (fallback — curl network error)
 MIDDAY 2026-10-29: Alpaca API still blocked (egress proxy 403 on paper-api.alpaca.markets). Cannot pull positions/orders. No trades possible. Action required: whitelist Alpaca paper API in cloud session network policy.
+
+---
+## 2026-12-02 11:15 UTC (fallback — curl network error)
+Pre-market 2026-12-02: HOLD. WTI 5.55, Brent 4.50 (Hormuz tankers mined). VIX 19.26. S&P futs -0.3%. 10Y yield 5.07%. ADP 80K forecast today. API still blocked — fix allowlist URGENT.
