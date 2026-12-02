@@ -34,6 +34,22 @@ No `.env` file found in project root. API credentials unavailable; stop placemen
 
 ---
 
+## 2026-12-02 — Midday Scan
+**Status:** BLOCKED — Alpaca API returning 403 via egress proxy (persistent since 2026-05-14)
+
+| Action | Status |
+|--------|--------|
+| Pull positions | FAILED (403) |
+| Pull orders | FAILED (403) |
+| Loser cut check (-7%) | SKIPPED (no data) |
+| Stop tightening | SKIPPED (no data) |
+| Thesis check | SKIPPED (no data) |
+| ClickUp notify | SKIPPED (also 403) |
+
+**Root cause:** Cloud session network policy blocks paper-api.alpaca.markets. Issue persistent 200+ days. Network allowlist update required.
+
+---
+
 ## 2026-10-29 — Midday Scan (12:11 ET / 17:11 UTC)
 **Status:** BLOCKED — Alpaca API and ClickUp API both returning 403 via egress proxy
 
