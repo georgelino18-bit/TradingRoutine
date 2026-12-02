@@ -235,3 +235,54 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-02 — Pre-market Research
+*NOTE: Perplexity API blocked (403 egress proxy). All market data via WebSearch fallback.*
+
+### Account
+- Equity: UNAVAILABLE — Alpaca API blocked (403) by cloud session egress proxy
+- Cash: UNAVAILABLE — last confirmed $100,000 (Day 0, May 2026)
+- Positions: UNKNOWN — SLB 340sh market order submitted 2026-05-15, fill status unconfirmed
+- Buying Power: UNKNOWN
+- Daytrade Count: UNKNOWN
+- **Action required:** Whitelist paper-api.alpaca.markets + api.perplexity.ai + api.clickup.com in cloud session network policy
+
+### Market Context
+- **WTI:** ~$85.55 (early Dec 2 Asia) / Dec 1 close $86.33 (+$3.93 on day) — Hormuz tanker mine attacks overnight, 2 tankers on fire
+- **Brent (Feb contract):** ~$94.50–96 — IRGC mines struck tankers in Hormuz; supply disruption risk elevated
+- **S&P 500 futures:** Down ~0.28–0.35% premarket (~7,394); S&P closed +0.81% Dec 1 (7,404). Index down ~12% from Oct peak — in drawdown territory
+- **Nasdaq:** Futures mixed/lower; AI/semis retreating after Marvell (MRVL) disappointed on guidance
+- **VIX:** ~19.26 (Dec 1 close, down 12.3% on day) — lowest since Nov 12; market anxiety subsiding despite drawdown
+- **10Y Treasury Yield:** 5.074% (+11.5bps Dec 1) — driven by strong JOLTS/mfg data; analysts warn 6.25%–6.5% possible 2-year horizon
+- **Sector YTD (approximate):** Energy (XLE) +38.9% | Consumer Staples (XLP) +21.1% | Health Care (XLV) +20.1% | Tech (XLK) +3.9–6.1% | Comm Services (XLC) -9.7 to -12.7% | Financials ~+0.9%
+
+### Today's Releases / Events
+- **ADP Employment (8:15 ET):** Forecast 80K, prior 86K — labor market softening signal
+- **NFP Friday:** Key macro event; ADP preview today
+- **Fed (Dec 9 meeting):** Rate hike almost fully priced in — hawkish environment
+- **Earnings pre-market:** Macy's (M — raised guidance), Cracker Barrel (CBRL), Signet Jewelers (SIG), Donaldson (DCI), BMO, BNS
+- **Earnings after-close:** Salesforce (CRM), Snowflake (SNOW) — cloud software key reads
+
+### Trade Ideas
+1. **SLB (revisit)** — Catalyst: WTI $85–86, Brent $95, Hormuz tanker attacks overnight = structural E&P capex bid. Energy sector +38.9% YTD (momentum confirmed). Entry: ~$56–58 on open if oil holds. Stop: 10% below entry (~$50–52). Target: $65 (+15%). R:R ~1.5:1 — borderline. BLOCKED: cannot place order or verify prior fill without API access.
+2. **XLE (sector ETF)** — Simpler energy exposure. Same thesis. Avoids single-stock event risk. Entry: open if WTI holds $84+. Stop: -10%. Target: +15%. R:R ~1.5:1. BLOCKED: same API issue.
+3. **HOLD on AI/Semis** — Marvell guidance weakness is a yellow flag for the cycle. NVDA and AMD retreating premarket. Rising yields (5.07%) compress growth multiples. No new entry in this sector today.
+
+### Risk Factors
+- Strait of Hormuz escalation (US-Iran war ongoing) — oil shock + stagflation risk; growth stocks suffer
+- 10Y yield at 5.07% and rising — multiple compression across equities
+- Fed hike Dec 9 — hawkish policy maintains pressure
+- Marvell guidance miss signals potential AI capex deceleration
+- ADP below forecast (80K) could accelerate yields if markets read as stagflationary
+- Warren Buffett death reported (single outlet, unconfirmed) — sentiment shock if confirmed
+- API blockage persistent 200+ days — cannot trade, monitor stops, or confirm positions
+
+### Decision
+**HOLD — no new trades today.**
+- Cannot execute orders (API blocked) — operational blocker
+- Even if API were accessible: AI/semis weakening + yields at 5.07% + Fed hike Dec 9 = poor risk environment for new long entries
+- Energy thesis remains valid (Hormuz, sector momentum) but prior SLB fill status unknown — cannot add to unknown position
+- Wait for: (1) API access restored, (2) ADP data print, (3) Salesforce/Snowflake earnings for cloud sector read
+- Priority: Resolve API network allowlist before any further workflows are meaningful
