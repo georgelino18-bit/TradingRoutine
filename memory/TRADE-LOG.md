@@ -34,6 +34,17 @@ No `.env` file found in project root. API credentials unavailable; stop placemen
 
 ---
 
+## 2026-12-03 — EOD Snapshot (Day N, Thursday)
+**Portfolio:** UNKNOWN | **Cash:** UNKNOWN | **Day P&L:** N/A | **Phase P&L:** N/A
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Alpaca API and ClickUp API both returned 403 via cloud egress proxy — paper-api.alpaca.markets and api.clickup.com are not in the network allowlist. No live account data could be retrieved. This issue has persisted since 2026-05-14 (204+ days). Last confirmed portfolio state: $100,000 cash, 0 positions (2026-05-13). Trades today: none confirmed. **Action required:** Add paper-api.alpaca.markets, api.clickup.com, and api.perplexity.ai to the cloud session network allowlist at https://code.claude.com/docs/en/claude-code-on-the-web.
+
+---
+
 ## 2026-10-29 — Midday Scan (12:11 ET / 17:11 UTC)
 **Status:** BLOCKED — Alpaca API and ClickUp API both returning 403 via egress proxy
 
