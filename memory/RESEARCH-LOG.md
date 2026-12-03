@@ -235,3 +235,68 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-03 — Pre-Market Research
+
+### Account Snapshot
+- Equity: UNAVAILABLE — Alpaca API 403 (egress proxy blocks paper-api.alpaca.markets; persistent since 2026-05-14)
+- Positions: UNKNOWN — last confirmed state: $100,000 cash, 0 positions (Day 0, 2026-05-13)
+- Cash: UNKNOWN
+- Buying Power: UNKNOWN
+- Daytrade Count: UNKNOWN
+- **Note:** Perplexity and ClickUp APIs also blocked. All market research via WebSearch fallback.
+
+### Market Context
+- **Oil:** WTI ~$87–88 / Brent ~$95–97. Hormuz shipping attacks driving prices up 4–5% this week. WTI Dec 1 settle $86.41; Dec 2 intraday ~$87.70. Brent nearing $100 possible if attacks escalate.
+- **S&P 500:** Futures mixed pre-open. Mini at ~7,406 (prior close 7,401). Nasdaq 100 futures +0.64%, Dow -0.36%. S&P +0.03–0.11% per most sources; some show -0.65% (conflicting timestamps). S&P 500 YTD: +8.2%.
+- **VIX:** ~18.4–19.3. Fell sharply from 40 on Nov 20 → ~19 by Dec 2. 3rd straight gain for equities. Regime: elevated but declining.
+- **Earnings BMO today:** Kroger (est. $1.16 EPS / ~$34B rev), Dollar General (est. $1.41–1.46 EPS / $11.14B rev), Hormel Foods, Brown-Forman, TD Bank, RBC, CIBC. Post-close: Ulta Beauty (est. $5.79 EPS).
+- **Economic Calendar:**
+  - Today (Dec 3): Weekly jobless claims 8:30 ET — minor
+  - Tomorrow (Dec 4): November Jobs Report 8:30 ET — MAJOR
+  - Dec 9: FOMC decision 2:00 PM ET (includes SEP); fed funds rate 3.75–4.00%
+  - Dec 10: November CPI 8:30 ET — MAJOR
+- **Hot sectors:** Quantum computing rally — IONQ +9% premarket, QBTS +34% last 5 days (sector relief rally post-November selloff; NSA post-quantum mandate driving narrative)
+
+### S&P 500 Sector Momentum YTD
+| Sector | YTD (est.) |
+|--------|-----------|
+| Energy (XLE) | +38.9% |
+| Consumer Staples (XLP) | +21.1% |
+| Health Care (XLV) | +20.1% |
+| S&P 500 (SPY) | +8.2% |
+| Information Technology | -2.9% to -10.6% (conflicting) |
+| Communication Services (XLC) | -9.7% |
+
+### Trade Ideas
+
+**1. Energy momentum continuation — XLE or oil services (SLB/HAL/CVX)**
+- Catalyst: Hormuz shipping attacks, WTI pushing $88+; energy YTD +38.9% (top sector)
+- Entry: Wait for intraday pullback to support after Jobs report tomorrow; avoid chasing premarket
+- Stop: 10% trailing GTC per rules
+- Target: +15–20% (tighten to 7% trail at +15%)
+- R:R: ~2:1 minimum
+- Risk: Oil demand destruction if macro weakens; supply surplus forecast in 2027; Jobs report tomorrow may move markets
+
+**2. Defensive consumer staples on Dollar General earnings (DG)**
+- Catalyst: DG reports BMO today; Consumer Staples YTD +21.1%; sector has sustained momentum
+- Entry: Only on confirmed beat + raised guidance; gap entries risky — wait for 30-min consolidation
+- Stop: -7% (manual) + 10% trailing GTC
+- Target: Prior highs
+- Risk: Earnings binary; retail headwinds; tariff exposure on imports
+
+**3. Watch-only: Quantum computing (IONQ)**
+- Not actionable today — speculative momentum, no fundamental catalyst, violates "patience > activity"
+- Monitor for pullback to 50-day MA (~$33) for potential entry next week if momentum sustains
+
+### Risk Factors
+- **Jobs report tomorrow (Dec 4):** High-impact; market positioning uncertain ahead of it → avoid new large entries today
+- **FOMC Dec 9 + CPI Dec 10:** Rate decision risk; two major macro prints within 7 days argues for caution
+- **Hormuz escalation:** Tail risk — if conflict broadens, risk-off could hurt equities even as energy rises
+- **VIX still elevated:** Down from 40 but at ~19; not fully complacent; don't size aggressively
+- **Account state unknown:** Cannot verify positions, stops, or buying power — critical operational risk
+
+### Decision
+**HOLD** — patience > activity. Three major macro catalysts in next 7 days (Jobs, FOMC, CPI) argue strongly for waiting. Cannot confirm account state. If APIs unblock: priority action is confirming position/stop status first, then evaluate energy entry post-Jobs-report on Dec 4. DG earnings could be a catalyst if confirmed beat — monitor today's open.
