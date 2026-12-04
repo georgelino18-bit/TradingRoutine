@@ -235,3 +235,39 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-04 — Pre-market Research
+
+### Account
+- Equity: UNAVAILABLE — Alpaca API 403 (cloud session egress proxy blocks paper-api.alpaca.markets)
+- Cash: ~$100,000 estimated (no confirmed trades since Day 0; all prior sessions blocked)
+- Buying power: ~$100,000 estimated
+- Daytrade count: UNKNOWN
+- Open positions: UNKNOWN (last confirmed state: 0 positions, $100k cash, 2026-05-13)
+
+### Market Context
+- WTI / Brent: WTI ~$86.41 (Dec 1 close); Strait of Hormuz attacks ongoing; +4.9% on Dec 1
+- S&P 500: ~7,344 (Nov 30 close); -3.1% for November; down -11.6% from Oct 6 high of 7,818 (correction territory)
+- VIX: ~15–19 estimated (undated live quotes; moderate, not alarming)
+- **KEY CATALYST TODAY: November Jobs Report (8:30 ET)** — market-moving; strong print = hawkish Fed signal
+- FOMC December 9 (5 days): **Rate HIKE close to certain** (Investing.com); 10-yr yield ~5% headwind for equities
+- CPI December 10 — next major inflation print
+- Quad witching December 18
+- Sector momentum: Recovery from Nov correction; chipmakers led decline; late-month buying emerging
+
+### Trade Ideas
+- NO NEW IDEAS — Fed rate hike imminent Dec 9; entering new positions with hike + jobs data uncertainty violates discipline
+- Monitor post-FOMC Dec 9 for fresh entries if market digests hike well
+- Energy (SLB, XOM) thesis weakened with WTI at $86 vs $101+ in May; R:R less compelling
+
+### Risk Factors
+- Fed rate hike Dec 9 — hawkish shock to equities (10-yr yield ~5%)
+- November jobs report today — binary; strong = amplifies hawkish concern
+- CPI Dec 10 — second binary within 7 days
+- S&P 500 still -6.1% below Oct 6 record; correction may not be over
+- Alpaca API inaccessible — cannot place or verify orders
+
+### Decision
+HOLD — Fed hike Dec 9 + jobs data today + CPI Dec 10 = three sequential binary risk events. No edge entering now. Patience > activity. API also inaccessible. Revisit post-FOMC Dec 9/10 for 2027 positioning. No trades executed.

@@ -24,3 +24,7 @@ Grade: D
 ---
 ## 2026-10-29 17:12 UTC (fallback — curl network error)
 MIDDAY 2026-10-29: Alpaca API still blocked (egress proxy 403 on paper-api.alpaca.markets). Cannot pull positions/orders. No trades possible. Action required: whitelist Alpaca paper API in cloud session network policy.
+
+---
+## 2026-12-04 13:44 UTC (fallback — ClickUp not configured)
+MARKET-OPEN 2026-12-04: NO TRADES — Alpaca API 403 (blocked 7 months). HOLD: Fed hike Dec 9 + Jobs Report today + CPI Dec 10 = 3 binary events this week. S&P 500 ~7,344 (-11.6% from Oct high). No edge for new entries. Revisit post-FOMC Dec 9–10.
