@@ -235,3 +235,43 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-04 — Pre-Market Research
+
+### Account Snapshot
+- **Status:** BLOCKED — Alpaca API returning 403 (cloud session egress proxy blocks paper-api.alpaca.markets; persistent since 2026-05-14)
+- **Equity:** UNKNOWN (last known: $100,000 cash, 0 positions from Day 0 baseline)
+- **Cash:** UNKNOWN
+- **Buying Power:** UNKNOWN
+- **Daytrade Count:** UNKNOWN
+- **Open Positions:** 0 (assumed — no fills confirmed since API inaccessible)
+- *Fallback: used WebSearch for all market data (Perplexity also 403)*
+
+### Market Context
+- **WTI:** ~$101.65 | **Brent:** ~$115.11 (last confirmed Oct 28, 2026 — data gap to today)
+- **S&P 500 Futures:** No live data; Dec 1 close saw AMD +8.4%, Bloom Energy +18.1%; index described as "recovery mode" but below October highs
+- **VIX:** ~17.20 (last confirmed Oct 29, 2026) — moderate fear, not elevated
+- **Sector YTD (H1 2026):** Tech +27.3% | Energy +20.9% | Materials +11.2% | S&P500 +10.3% | Financials +0.6% (laggard)
+
+### Today's Key Releases
+- **08:30 ET — November NFP Jobs Report** (prior: +165K, unemployment 4.1%) — CRITICAL catalyst today
+- **Dec 9 — FOMC Rate Decision** (5 days out) — high macro risk; market positioning pre-Fed
+- **Dec 10 — November CPI** — Fed sets policy BEFORE this print (notable risk)
+- **Earnings today:** 9 companies reporting, 0 confirmed before-open; timing TBD
+
+### Trade Ideas
+1. **AMD** — Waymo autonomous driving partnership announced Dec 1 (+8.4%); AI/semiconductor tailwind; sector (Tech) has YTD momentum. Entry on pullback post-gap. Stop: -10% from entry. Target: +20-25%. Catalyst clear. *Watch: overbought after +8% gap — may need 2-3 day consolidation*
+2. **Energy (XOM/SLB/CVX)** — WTI structural bid ~$101 with Hormuz premium intact; Energy sector +20.9% YTD momentum. Prior SLB order placed May 15 (unconfirmed fill due to API blockage). *Cannot enter without confirmed position/order state*
+3. **Wait-and-see on NFP** — Jobs report at 8:30 ET could swing risk-on/off materially; entering before print is gambling. If +150K+ and unemployment ≤4.1% → risk-on, favor Tech/Industrials. If miss → defensives, hold cash.
+
+### Risk Factors
+- **API blockage (critical):** Cannot read positions, orders, or account equity. All workflow steps requiring Alpaca are non-functional. If SLB order from May 15 did fill, it may have no stop protection for 200+ days.
+- **FOMC + CPI timing:** Fed decides Dec 9, CPI releases Dec 10 — twin macro events create outsized volatility risk next week
+- **NFP today:** A surprise miss could reverse recent "recovery" narrative quickly
+- **Tech froth:** AMD up 8% in one session; entering a gap without consolidation violates discipline
+
+### Decision
+**HOLD** — Default per strategy rules. Cannot place/verify trades without API access. NFP at 8:30 ET is a binary event; patience > activity. Priority action: restore API access (whitelist cloud egress IPs at paper-api.alpaca.markets, api.clickup.com, api.perplexity.ai).
+
