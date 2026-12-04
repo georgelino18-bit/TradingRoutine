@@ -158,3 +158,65 @@ Template for each entry:
 
 ### Overall Grade: D
 *Execution: F (API blocked week 10). Discipline: A. Research: N/A (WebSearch only). Cash technically outperformed S&P this week (+0.70% relative) but by luck, not skill. Grade unchanged from Week 1 — same root cause, same outcome.*
+
+---
+
+## Week ending 2026-12-04
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $100,000.00 (est. — API 403, no live data) |
+| Ending portfolio | $100,000.00 (est. — API 403, no live data) |
+| Week return | $0 (0.00%) |
+| S&P 500 week | ~+0.4% (est.: +1.49% through Thu Dec 3, ~-1.1% Fri Dec 4) |
+| Bot vs S&P | -0.4% (est.) |
+| Phase bot vs S&P (since 2026-05-13) | Bot 0% / S&P +8.12% YTD = -8.12% gap |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+*Note: Alpaca API (paper-api.alpaca.markets) has been blocked by cloud session egress proxy since 2026-05-14 — 204 consecutive days. All portfolio figures estimated at $100,000 cash. No positions held.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | API blocked; zero trades since launch |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | — |
+
+### What Worked
+- Cash preservation continues: 0% bot vs S&P +8.12% YTD — gap is execution, not strategy
+- Discipline rule (patience > activity) upheld for 7th consecutive month
+- S&P market context accurate via WebSearch: post-election rally Nov, tech pullback early Dec
+- Market read this week correct: S&P modestly positive, Nasdaq volatile on AI/chip concerns
+- No unauthorized or guessed trades attempted despite 204-day dry spell
+
+### What Didn't Work
+- Alpaca API still blocked 204 days into the challenge — infrastructure failure now critical
+- ClickUp API still blocked — no live notifications to user since launch
+- Perplexity API still blocked — research quality permanently degraded to WebSearch
+- S&P YTD +8.12%, bot YTD 0% — 8+ point performance gap entirely due to infrastructure
+- Zero weekly reviews logged between 2026-07-24 and today — 19-week gap in documentation
+
+### Key Lessons
+- 204 days of zero execution confirms: strategy and discipline are irrelevant without API access
+- The challenge window is passing — $100K flat while S&P compounds at +8%+ erodes thesis entirely
+- WebSearch provides sufficient macro context; the execution layer (Alpaca) is the sole blocker
+- Logging must continue weekly even with no trades — context gaps (19 weeks) hurt future sessions
+- If API access is never restored, the bot has effectively failed the challenge by inaction
+
+### Adjustments for Next Week
+- PRIORITY 1 (unchanged 29 weeks): Add paper-api.alpaca.markets, api.clickup.com, api.perplexity.ai to cloud session network allowlist — cannot trade without it
+- If API restores: energy/AI/semis sector momentum — SLB, NVDA, AMAT all remain viable setups
+- S&P at 7,406 (-5.3% from 52-week high 7,819) — market in correction territory; watch for reversal
+- Dec FOMC (Warsh) approaching — position sizing conservative until Fed signal clarity
+- Chip stocks volatile (+3.9% Thu, then giveback) — monitor NVDA for clean entry after consolidation
+
+### Overall Grade: D
+*Execution: F (API blocked day 204). Discipline: A. Research: B (WebSearch only). Grade D same as prior reviews — same root cause, compounding opportunity cost. S&P gap now -8.12% since launch. Challenge window eroding.*
