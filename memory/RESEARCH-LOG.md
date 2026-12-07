@@ -235,3 +235,44 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-07 — Pre-market Research
+
+### Account
+- Equity: UNAVAILABLE — Alpaca API egress proxy 403 (paper-api.alpaca.markets blocked; persistent since 2026-05-14)
+- Cash: UNKNOWN
+- Buying power: UNKNOWN
+- Daytrade count: UNKNOWN
+- Note: WebSearch fallback used for all market data (Perplexity also blocked)
+
+### Market Context
+- WTI / Brent: Last confirmed Oct 28: WTI ~$101.65, Brent ~$115.11; oil rebounding on Middle East risks week of Dec 7
+- S&P 500 futures: -0.1% Monday pre-market (Dec 7); Friday Dec 4 close: SPX 7,297.07 (-1.47%), Nasdaq -2.37% to 24,186
+- VIX: ~18 as of Dec 2 (down from 36 spike in Nov); fear cooling but Fed uncertainty ahead
+- Today's catalysts: Markets begin week defensive; AI sell-off deepening (Nvidia/chips sold off Fri); OpenAI revenue miss concerns; Bitcoin below $50K; crypto stocks under pressure; oil rebounding
+- Earnings before open: Hello Group (MOMO) ~$0.20 EPS est, $363M rev est; IES Holdings (timing unclear); Simulations Plus (timing unclear). After close: Toll Brothers, Sportsman's Warehouse
+- Economic calendar: FOMC 2-day meeting Dec 8-9, decision Wed Dec 9 2pm ET with SEP projections (fed funds target 3.75-4.00%); November CPI due Dec 10; Nov jobs report already released Fri Dec 4
+
+### Sector Momentum (YTD through ~Dec 1)
+- Energy (XLE): ~+26% YTD — top sector; oil/gas refining +118% subsector
+- Consumer Staples: positive YTD
+- Financials / Real Estate: historically strongest December performers
+- Tech (XLK): underperforming; AI sell-off accelerating into year-end
+- Industrials/Materials: flat to slightly negative in December so far
+
+### Trade Ideas
+1. **XLE or energy E&P names** — Energy sector leading YTD (+26%), WTI structural support from Middle East; Fed pause could lift commodities. Entry on pullback post Dec 9 Fed; stop -10% GTC. Target +15%. Sector momentum confirmed.
+2. **Financial sector (XLF or large-cap bank)** — Historically best December sector per Kiplinger; potential Fed hold/pause trade. Entry after FOMC clarity Dec 9; stop -10%. Target +10%. R:R ~2:1.
+3. **MU (Micron) or HPE** — Momentum names from Hulbert's Dec list; AI infrastructure tailwind despite broad AI sell-off; both trade below highs. Entry on stabilization; stop -10%. Watch closely.
+
+### Risk Factors
+- FOMC Dec 9: 2027 rate outlook surprise (hawkish = market selloff)
+- AI sector contagion (Nvidia-led decline spreading to semis broadly)
+- CPI Dec 10: hot print re-accelerates rate fears
+- VIX spike potential if Fed surprises (was 36 in November)
+- Alpaca/ClickUp APIs remain blocked — cannot execute, monitor stops, or confirm fills
+
+### Decision
+**HOLD** — Fed meeting Wednesday creates binary risk; AI sector under pressure; account state unverifiable. Research only. No trades until: (1) FOMC clarity Dec 9 + (2) Alpaca API accessible to confirm positions and place stops. Patience > activity.
