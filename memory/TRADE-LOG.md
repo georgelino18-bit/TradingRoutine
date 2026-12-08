@@ -54,3 +54,20 @@ No `.env` file found in project root. API credentials unavailable; stop placemen
 - data.alpaca.markets
 - api.clickup.com
 - api.perplexity.ai
+
+---
+
+## 2026-12-08 — Midday Scan
+**Status:** BLOCKED — Alpaca API returning 403 via egress proxy (unchanged from 2026-10-29)
+
+| Action | Status |
+|--------|--------|
+| Pull positions | FAILED (403) |
+| Pull orders | FAILED (403) |
+| Loser cut check (-7%) | SKIPPED (no data) |
+| Stop tightening | SKIPPED (no data) |
+| Thesis check | SKIPPED (no data) |
+| ClickUp notify | FAILED (403) |
+
+**Root cause:** paper-api.alpaca.markets not in cloud session network allowlist. Issue unresolved for 7+ months.
+**Action required:** Whitelist the endpoints in cloud session network policy (see docs: https://code.claude.com/docs/en/claude-code-on-the-web).
