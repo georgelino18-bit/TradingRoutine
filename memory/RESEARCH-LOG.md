@@ -3,6 +3,47 @@
 Daily pre-market research entries will be appended here.
 Format each entry:
 
+---
+
+## 2026-12-08 — Pre-Market Research
+
+### Account Snapshot
+- Equity: UNAVAILABLE — Alpaca API 403 (proxy block persistent since 2026-05-14)
+- Cash: ~$100,000 (estimated — no positions ever confirmed placed)
+- Positions: 0 (last confirmed state)
+- Buying power: ~$100,000 estimated
+- Day-trade count: 0
+- **API STATUS: ALL WRAPPERS BLOCKED** — alpaca.sh, perplexity.sh, clickup.sh all 403 via egress proxy
+
+### Market Context (WebSearch fallback — Perplexity blocked)
+- **Oil:** WTI ~$101–102 / Brent ~$115 (last confirmed Oct 28); Hormuz disruption narrative structural; Oil & Gas Refining +118% YTD through Dec 1 — energy sector dominant
+- **Indices:** S&P 500 positive tone early December; June had 9 consecutive winning weeks; exact Dec 8 premarket not available
+- **VIX:** ~18 on Dec 2 (down sharply from ~36 spike on Nov 20); currently in "normal" range; prior panic fully unwound
+- **FOMC:** 2-day meeting BEGINS TODAY (Dec 8); decision Wednesday Dec 9 2:00 PM ET + press conference 2:30 PM; market pricing ~25bp HIKE (single source — treat as directional, not confirmed)
+- **Economic releases today:** NFIB Small Business Optimism; US Trade Balance; China Nov CPI/PPI
+- **This week:** Nov CPI Thursday Dec 10 8:30 AM ET (unusual: lands AFTER Fed decision); weekly jobless claims Dec 10; Nov PPI Dec 15
+- **Nov jobs report:** Already released Dec 4 (pre-FOMC data already priced in)
+- **Earnings today (pre-market):** None confirmed from available data; Broadcom (AVGO) earnings noted as the week's major event (after-hours timing unclear)
+- **Sector momentum YTD:** Energy #1 (Oil & Gas Refining +118%, broad Energy strong); Aug leaders: Energy, Healthcare, Materials, Financials; Tech positive YTD; Financials lagging
+
+### Trade Ideas
+1. **Energy / Oil & Gas Refining (e.g., VLO, MPC, PSX)** — Catalyst: sector momentum #1 YTD, WTI structurally supported by Hormuz, refining margins elevated; Entry: post-FOMC clarity; Stop: 10% trail; Target: continuation of YTD trend; R:R TBD on entry. **WAIT — do not enter before Fed decision.**
+2. **Broadcom (AVGO)** — Catalyst: AI semiconductor demand, earnings this week; Entry: gap-up reaction post-earnings if thesis intact; Stop: 10% trail; Target: 2:1 R:R minimum. **Monitor post-earnings only.**
+3. **Healthcare (e.g., UNH, LLY)** — Catalyst: sector showed August strength, defensive positioning ahead of uncertain Fed; Entry: post-FOMC dip buy if market sells off; Stop: 7-8% below entry. **Secondary watch.**
+
+### Risk Factors
+- FOMC decision tomorrow (Dec 9): 25bp hike expectations → risk-off if hawkish surprise; VIX could re-spike from ~18 toward recent 36 high
+- Nov CPI Thursday arrives AFTER the Fed decision — unusual sequencing creates two-step risk event this week
+- Alpaca API blocked for 7+ months — cannot execute, monitor positions, or place stops; all trading is non-functional
+- Market near highs; nine-week winning streak = extended; pullback risk elevated
+
+### Decision
+**HOLD — do not trade.**
+- API blockage makes execution impossible regardless of thesis quality
+- FOMC decision tomorrow is a binary event; entering before it is unnecessary risk
+- Patience > activity (strategy rule #11)
+- **CRITICAL ACTION REQUIRED:** Cloud session egress proxy must whitelist paper-api.alpaca.markets, api.clickup.com, api.perplexity.ai before any workflow can function. This has been unresolved since 2026-05-14 (207 days).
+
 ## YYYY-MM-DD — Pre-market Research
 
 ### Account
