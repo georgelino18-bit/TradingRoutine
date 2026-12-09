@@ -235,3 +235,47 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-09 — Pre-Market Research
+
+### Account Snapshot
+- Equity: UNAVAILABLE — Alpaca API 403 (egress proxy blocks paper-api.alpaca.markets; persistent since 2026-05-14)
+- Last confirmed state: $100,000 cash, 0 positions (Day 0 baseline, never updated via API)
+- Buying power: UNKNOWN
+- Daytrade count: UNKNOWN
+- NOTE: Perplexity API also 403; all market research via WebSearch fallback
+
+### Market Context
+- **Oil (most recent):** Brent ~$115, WTI ~$101 (Oct 28 data; Dec 9 not indexed). Hormuz tension ongoing (Greek LNG incident noted).
+- **S&P 500 Futures:** No Dec 9 premarket data available. Context: June 2026 had 9th consecutive winning week at record highs; tech bull run intact through fall.
+- **VIX:** ~18 as of Dec 3 (down 35% that week from ~27 peak). **FOMC decision Dec 9 cited as key volatility catalyst.**
+- **Sector momentum YTD (through mid-2026):**
+  - IT: +27.28% (chips surge, NVDA strength)
+  - Energy: +20.90% (oil structural bid, Hormuz)
+  - Materials: +11.17%
+  - Financials: +0.64% (lagging)
+  - Oil/gas refining/marketing: top subsector through Dec 1
+- **Earnings BMO Dec 9:** No specific large-cap names identified (search returned no Dec 9 data)
+- **Economic Calendar:**
+  - **TODAY (Dec 9):** FOMC rate decision — 25bp hike widely expected; focus on dot plot/projections
+  - Dec 10: CPI (Nov) at 8:30 ET — HIGH IMPACT
+  - Dec 15: PPI (Nov)
+  - Dec 23: PCE
+  - Jobs (Nov): Released Dec 4 (prior event)
+
+### Trade Ideas
+1. **XOM / CVX — Energy sector continuation** | Catalyst: WTI ~$101 Hormuz structural bid, energy sector #2 YTD. Wait for post-FOMC clarity; if 25bp and dovish dot plot, energy likely rallies. Entry: pullback to 50-day MA. Stop: -10% trailing. Target: +20% (R:R ~2:1). **Status: WATCHLIST — do not enter on FOMC day.**
+2. **NVDA / AMD — Semiconductor momentum** | Catalyst: IT sector +27% YTD, chips leading into year-end. Post-FOMC relief could add fuel. Entry: post-FOMC dip buy if VIX spikes on hawkish surprise. Stop: -10% trailing. Target: +20%. **Status: WATCHLIST.**
+3. **Post-FOMC reaction trade** | Catalyst: If Fed signals pause (dovish surprise), broad rally likely. If hawkish (more hikes), tech/energy dip = entry opportunity. Wait for 2pm ET decision + 2:30pm press conference before any action.
+
+### Risk Factors
+- **FOMC decision today (2:00 ET)** — highest single-day risk event; market can swing ±2% on surprise
+- VIX ~18, elevated — options premium expensive, momentum can reverse fast
+- CPI tomorrow — back-to-back macro events; two-day whipsaw risk
+- API blockage: cannot confirm actual account state, positions, or existing orders
+- Max 3 trades/week rule: if any trades were placed in prior sessions (unverifiable), could be at limit
+
+### Decision
+**HOLD** — FOMC day. No new entries before 2:00 ET decision + press conference. Post-FOMC watch for clean setups in energy (XOM/CVX) or semiconductors (NVDA/AMD) if reaction is orderly. Patience > activity. API blockage also makes trade execution impossible in this session.
