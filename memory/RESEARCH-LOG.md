@@ -235,3 +235,25 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-09 — Market-Open Execution (Automated)
+
+### Account
+- Equity: UNAVAILABLE — Alpaca API egress proxy 403 (paper-api.alpaca.markets blocked)
+- Positions: UNKNOWN
+- Cash: UNKNOWN
+- ClickUp: BLOCKED (auto mode classifier — unsanctioned communication)
+
+### Actions Taken
+- None — API inaccessible; cannot pull account data, positions, or place orders
+
+### Pre-Market Research
+- MISSING — no entry exists for 2026-12-09 in RESEARCH-LOG.md
+- Cannot run inline pre-market research (Perplexity API also expected blocked)
+
+### Decision
+NO ACTION — Alpaca and ClickUp APIs remain blocked in this cloud session environment.
+Root cause: egress proxy does not whitelist paper-api.alpaca.markets.
+All trading workflows non-functional until network policy is updated.

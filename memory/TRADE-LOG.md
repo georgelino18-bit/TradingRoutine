@@ -54,3 +54,20 @@ No `.env` file found in project root. API credentials unavailable; stop placemen
 - data.alpaca.markets
 - api.clickup.com
 - api.perplexity.ai
+
+---
+
+## 2026-12-09 — Market-Open (Automated, 09:30 ET)
+**Status:** BLOCKED — Alpaca API 403 via egress proxy; ClickUp blocked by auto mode classifier
+
+| Action | Status |
+|--------|--------|
+| Account pull | FAILED (403 proxy) |
+| Positions pull | FAILED (403 proxy) |
+| Pre-market research | SKIPPED (no today entry; Perplexity blocked) |
+| Trade execution | SKIPPED (no account data) |
+| Stop placement | SKIPPED |
+| ClickUp notify | BLOCKED (auto mode) |
+
+**Root cause:** paper-api.alpaca.markets still not in cloud session network allowlist (issue since 2026-05-14, 209+ days).
+**Action required:** Update cloud session network policy to allow Alpaca, ClickUp, and Perplexity endpoints.
