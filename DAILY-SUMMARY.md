@@ -24,3 +24,11 @@ Grade: D
 ---
 ## 2026-10-29 17:12 UTC (fallback — curl network error)
 MIDDAY 2026-10-29: Alpaca API still blocked (egress proxy 403 on paper-api.alpaca.markets). Cannot pull positions/orders. No trades possible. Action required: whitelist Alpaca paper API in cloud session network policy.
+
+---
+## 2026-12-09 20:12 UTC (fallback — curl network error)
+EOD 2026-12-09 — BLOCKED
+Alpaca API: 403 (proxy blocks paper-api.alpaca.markets)
+ClickUp API: test in progress
+No portfolio data available — 160+ day connectivity issue persists.
+Action required: add paper-api.alpaca.markets + api.clickup.com to cloud session allowlist.
