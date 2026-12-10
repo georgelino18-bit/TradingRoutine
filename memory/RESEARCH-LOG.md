@@ -235,3 +235,50 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-10 — Pre-market Research
+
+### Account
+- Equity: UNAVAILABLE — Alpaca API egress 403 (paper-api.alpaca.markets blocked; persistent since 2026-05-14)
+- Cash: ~$100,000 (last confirmed Day 0)
+- Buying power: ~$100,000 (estimated)
+- Daytrade count: 0
+- Positions: 0 (no trades successfully executed — API never accessible in this cloud env)
+- **Action required:** Add paper-api.alpaca.markets, data.alpaca.markets, api.clickup.com, api.perplexity.ai to cloud session network allowlist
+
+### Market Context
+- **WTI / Brent:** WTI ~$81.40–82.29 (Dec 8 close) | Brent ~$89.66–90.75 | Spread ~$8
+- **S&P 500 futures:** -43pts to ~7,221 (-0.78% premarket) vs prior close ~7,258; Dow ~50,608
+- **10-yr yield:** ~4.95%
+- **VIX:** ~20.8–22.4 (Dec 9 close); 52-wk high 40 on Nov 20; now off highs but elevated
+- **CPI (8:30 ET today):** Nov headline forecast -0.1% MoM / +3.7% YoY; Core +0.2% MoM / +2.9% YoY; Oct was +0.4% / +0.3% core
+- **Fed:** Hiked 25bps Dec 9 → 4.00–4.25% target; signaled 2 more hikes in 2027; inflation not at 2% until 2029 per SEP
+- **Earnings before open:** CIEN (est. EPS $2.08, rev $1.76B), BIRK (est. $0.47), UEC (est. -$0.04)
+- **Big movers overnight:** MU +11.1% (buyback $35.16B), Chewy +28.3% (beat/raise), MBX +64.1% (weight-loss drug), MOD +22.7% (Samsung acq); NVDA weak (export-control 10-Q warning), Salesforce -4.7%, Tesla -4.3%, MSFT -3.9%
+- **Sector momentum YTD (thru Dec 1):** Energy #1 — Oil & Gas Refining & Marketing +118.4% YTD; Industrials outperforming; IT fell to 7th (export controls, inflation); Healthcare and Staples rallying
+- **Note:** Perplexity API also blocked (403); all research via WebSearch fallback
+
+### Trade Ideas
+1. **Energy refiners (PSX / VLO / MPC)** — Energy sector #1 YTD, WTI stable $81–82, refining margins intact, rate-resistant sector
+   - Entry: on CPI-driven dip; stop 10% below entry; target +20–25%
+   - Risk: CPI overshoot sparks broad selloff before entry
+2. **MU (Micron)** — $35.16B buyback authorized; semis momentum if inflation in-line
+   - Entry: pullback to $95–100 zone after gap; stop 7–10% below; target $115–120
+   - Risk: hawkish CPI reaction reverses gap; NVDA export-control contagion
+3. **CIEN (Ciena)** — Reports today BMO, est. EPS $2.08; networking/fiber demand thesis intact
+   - Entry: gap-and-hold above resistance on beat; stop 7% below; target depends on guidance
+   - Risk: miss or guidance cut; macro overhang on rate-sensitive infrastructure spend
+
+### Risk Factors
+- CPI above consensus → more hawkish repricing → broad selloff; S&P 7,200 key support
+- Fed signaling 2 more hikes in 2027 → elevated rate environment depresses growth multiples
+- VIX still elevated ~21; not in full fear but not complacent
+- NVDA export-control warning could dampen semis broadly
+- API blockage: cannot execute any trades in this environment regardless of opportunity
+- 10-yr at 4.95% — approaching 5% again; historically negative for equities short-term
+
+### Decision
+**HOLD** — CPI binary event at 8:30 ET; do not establish positions into unknown print. If CPI inline or below → reassess energy/refiner entry. If CPI hot → stay cash, preserve capital. API still blocked anyway; execution not possible until network allowlist is updated.
+
