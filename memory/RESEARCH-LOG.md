@@ -235,3 +235,30 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-10 — Market-Open Workflow
+
+### Account
+- Equity: UNAVAILABLE — Alpaca API egress proxy 403 (paper-api.alpaca.markets blocked)
+- Positions: UNKNOWN — cannot retrieve
+- Cash: UNKNOWN
+- ClickUp: ALSO BLOCKED (same egress policy)
+
+### Actions Taken
+- None — API inaccessible; cannot pull positions, execute trades, or notify
+
+### Status
+- **PERSISTENT BLOCKER:** paper-api.alpaca.markets has been 403-blocked since 2026-05-14 (7+ months)
+- api.clickup.com also blocked in this cloud session environment
+- Root cause: cloud session network policy does not whitelist these endpoints
+
+### Decision
+NO TRADES — API blockage prevents all execution. Manual action required.
+
+**Resolution path:**
+1. Go to https://code.claude.com and edit this cloud session's network policy
+2. Add to allowlist: paper-api.alpaca.markets, data.alpaca.markets, api.clickup.com, api.perplexity.ai
+3. Alternatively, run the bot locally where these endpoints are reachable
+
