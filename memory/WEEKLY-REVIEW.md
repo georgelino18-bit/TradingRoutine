@@ -158,3 +158,63 @@ Template for each entry:
 
 ### Overall Grade: D
 *Execution: F (API blocked week 10). Discipline: A. Research: N/A (WebSearch only). Cash technically outperformed S&P this week (+0.70% relative) but by luck, not skill. Grade unchanged from Week 1 — same root cause, same outcome.*
+
+---
+
+## Week ending 2026-12-11
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $100,000.00 (est. — API 403, no live data) |
+| Ending portfolio | $100,000.00 (est. — API 403, no live data) |
+| Week return | $0 (0.00%) estimated |
+| S&P 500 week | ~-2.5% (7,297→~7,118; Thu -2.91%; partial Fri recovery) |
+| Bot vs S&P | +2.5% (cash preserved in down week) |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+*Note: Alpaca API still returning 403 via egress proxy. No live data retrievable. Portfolio assumed $100,000 cash. ~Week 30 of challenge.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | API blocked; no trades confirmed |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | — |
+
+### What Worked
+- Cash preservation: S&P ~-2.5% week — flat portfolio +2.5% relative
+- Avoided Thu selloff (-2.91% S&P) driven by AI infra concerns + hawkish Fed signals
+- Sector read accurate: AI/tech volatile (infra financing fears), semis whipsawed
+- Discipline held 30 consecutive weeks despite total API blockage
+- WebSearch fallback provided macro context (Fed hawkishness, Broadcom recovery, Dec FOMC)
+
+### What Didn't Work
+- Alpaca API returning 403 for ~30 weeks straight — zero execution capability
+- Perplexity + ClickUp APIs also blocked in this cloud session
+- Zero capital deployed ~30 weeks; massive opportunity cost
+- S&P YTD still ~+6% despite this week's drop; bot at 0%
+- Phase underperformance vs S&P: ~-6% from deployment failure alone
+
+### Key Lessons
+- Cloud session egress proxy blocks all three critical endpoints (Alpaca, Perplexity, ClickUp) — single infra failure kills all workflows
+- 30 weeks of correct macro/sector analysis with zero execution = zero alpha
+- Cash outperforming 3x in down weeks is luck, not edge; can't count on it in up weeks
+- Dec FOMC (upcoming) = binary rate event; correct to stay cash into it regardless of API status
+- Must escalate network allowlist — this is the only blocker
+
+### Adjustments for Next Week
+- PRIORITY 1 (unchanged 30 weeks): Add to cloud session allowlist: paper-api.alpaca.markets, api.clickup.com, api.perplexity.ai
+- If API restored: evaluate semis/Broadcom post-volatility entry; Dec FOMC approaching — wait for post-decision clarity
+- Dec FOMC binary — hold cash until rate decision resolved
+- Continue weekly logging even without live data
+
+### Overall Grade: D
+*Execution: F (API blocked week ~30). Discipline: A. Research: B- (WebSearch only). Cash +2.5% vs S&P this week by luck. Grade D unchanged — correct reads, zero shots taken. Not an F: patience and rules followed perfectly.*
