@@ -235,3 +235,88 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-11 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** UNAVAILABLE — Alpaca API blocked (egress proxy 403, paper-api.alpaca.markets)
+- **Cash/Positions:** UNKNOWN — persistent blockage since 2026-05-14
+- **Buying Power:** UNKNOWN
+- **Daytrade Count:** UNKNOWN
+- **Last Known State:** $100,000 cash, 0 confirmed positions (may have SLB open from 2026-05-15 unconfirmed fill)
+
+### Market Context
+
+**Oil:**
+- WTI ~$81.88, Brent ~$90.07 as of Dec 8 (after 4-day slide from $101 highs)
+- Bearish: Record US crude output, rising inventories
+- Bullish floor: Hormuz shipping attacks ongoing (structural risk)
+
+**Equities/Indices:**
+- S&P 500 futures: No Dec 11 data confirmed; mid-Oct saw modest gains
+- VIX: ~18 as of Dec 2 (down from ~36 spike on Nov 20); 5-session decline; fear subsiding but elevated vs summer
+
+**FOMC (Dec 9 decision):**
+- **+25bps hike** — fed funds rate now **4.00%–4.25%** (unanimous, 12-0)
+- Chair Kevin Warsh. Projects further hikes in 2027
+- Hawkish posture; rate environment tightening
+
+**CPI (Nov 2026, released Dec 10):**
+- **Headline: 3.7% YoY** (in-line with consensus), -0.1% MoM
+- **Core: 2.9% YoY**, +0.2% MoM (softer than 0.3% expected)
+- Energy -4.6% MoM; gas -8.6% MoM — deflationary drag
+- Core trend WORRYING: 2.6% Sep → 2.9% Nov — heading wrong direction
+
+**Earnings Today (Dec 11):**
+- 10 reports on calendar; none confirmed before open (all timing TBD)
+- No major catalysts from pre-market earnings
+
+**Sector Momentum YTD (thru Dec 1):**
+- Consumer Staples: +20.0% — leading
+- Health Care: +18.3% — strong
+- Energy: Pulled back from spring highs (~+34% peak); Oil & Gas Refining sub-sector +118.4% YTD
+- Tech: Led at mid-year (+27%); current standing unclear post-Oct slowdown
+- Financials: Lagged at mid-year (0.64%)
+
+### Trade Ideas
+
+**1. XLP or Consumer Staples stock (e.g., KO, PG, COST)**
+- Catalyst: Sector leading YTD (+20%), defensively positioned for rising-rate environment
+- Entry: Wait for pullback to 50-day MA; stop 10% below entry
+- Target: 2:1 R:R minimum
+- Risk: Fed hiking = higher discount rates; staples can be rate-sensitive
+
+**2. Healthcare (e.g., UNH, LLY, ABBV)**
+- Catalyst: Sector #2 YTD (+18.3%); defensive + AI drug discovery tailwinds
+- Entry: Momentum continuation on breakout
+- Stop: 10% trailing; tighten to 7% at +15%
+- Risk: Political/regulatory risk in election aftermath; drug pricing reform
+
+**3. Energy caution — WAIT**
+- WTI down sharply from $101 highs; inventories rising; Fed hiking = demand headwind
+- Do NOT add new energy exposure until oil stabilizes above $85+
+- SLB position (if open) needs stop confirmed at 10% trailing
+
+### Risk Factors
+- Fed in hiking cycle (4.00-4.25%, more hikes projected for 2027) — rate-sensitive sectors vulnerable
+- Core CPI trending higher (2.6% → 2.9%) — inflation not solved
+- Oil down ~20% from highs — energy thesis weakening
+- VIX spiked to 36 on Nov 20 (flash event?); currently calmer at 18 but risk of re-escalation
+- API connectivity still blocked — cannot confirm account state, positions, or stop orders
+- **CRITICAL:** Cannot place/modify/confirm any orders until Alpaca API access restored
+
+### Decision
+**HOLD — NO NEW TRADES**
+
+Reasons:
+1. Cannot confirm account state or stop orders (API blocked)
+2. Rising rate environment (Fed just hiked; more projected) = risk-off bias
+3. Core inflation trending wrong direction
+4. 3 max new trades/week rule — patience > activity
+5. No confirmed catalysts for today's pre-market
+
+**Action Required (manual):** Restore API access to paper-api.alpaca.markets. Once confirmed, verify: (a) any SLB position and stop, (b) account equity/buying power, (c) trailing stop orders active.
+
+*Note: Perplexity API also blocked. All research via WebSearch fallback.*
