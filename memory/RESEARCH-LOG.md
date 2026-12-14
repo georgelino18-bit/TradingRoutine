@@ -235,3 +235,42 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-14 — Pre-market Research
+*[WebSearch fallback — Perplexity API blocked (403); Alpaca API blocked (403)]*
+
+### Account
+- Equity: UNAVAILABLE — Alpaca egress proxy 403 (paper-api.alpaca.markets blocked; persistent since 2026-05-14)
+- Positions: UNKNOWN — last confirmed state: $100,000 cash, 0 positions (2026-05-13)
+- Cash: UNKNOWN
+- Buying Power: UNKNOWN
+- DayTrade Count: UNKNOWN
+
+### Market Context
+- **Oil:** WTI ~$77.20 | Brent ~$85.26 — WTI crashed ~6% Friday on demand fears + Middle East de-escalation hopes; Iran claimed Hormuz mine strikes, US denied. 52-week WTI range: $55.27–$112.95
+- **S&P 500 Futures:** +0.57% at ~7,107 premarket. S&P had back-to-back weekly losses of -3.2% and -1.5%
+- **Nasdaq Futures:** +0.39%
+- **VIX:** 23.25 (Dec 11 close) — elevated; above 50-day avg 20.62; 52-week range 13.47–35.89
+- **Sectors YTD:** Energy +38–43% (leader) | Tech mixed (+40% or -3–7% depending on source) | Comm Services + Cons Disc weakest
+- **Today's Releases:** No major data. PPI tomorrow (Dec 15 8:30 ET), Retail Sales Wed Dec 16, Jobless Claims Thu Dec 18
+- **Already Released:** FOMC hiked Dec 9; CPI Dec 10; Jobs Dec 4
+- **Earnings Today:** None pre-market. Oracle (ORCL) reports after close — key AI trade test; Dave & Buster's also today
+- **This Week:** ECB +25bps expected | BoE +25bps expected | BoJ decision Friday | Commerce Sec. Lutnick export controls testimony Thu
+
+### Trade Ideas
+1. **ORCL (post-close trigger)** — Oracle reports after close tonight; biggest AI-infrastructure test of Q4. Beat + raised guidance → gap-up setup for tomorrow morning. Entry: gap open ~$220–225, 10% trailing stop, target +20% (~$265). Catalyst: AI cloud deal flow. *Wait for print — no entry today.*
+2. **Energy dip watch** — WTI -6% Friday but structural Hormuz/Iran risk persists. Energy sector YTD leader. If WTI stabilizes above $75 and Energy sector holds, potential entry in XOM/CVX/SLB on 2–3 day recovery. *API access required to execute.*
+3. **MU (later this week)** — Micron earnings due this week; AI HBM memory demand story. Pre-earnings momentum if tech sentiment recovers on Oracle beat. Entry: pullback to 50-day, 10% stop. *Monitor Oracle reaction first.*
+
+### Risk Factors
+- VIX 23.25 — elevated; central bank cluster uncertainty all week
+- S&P back-to-back weekly losses; technicals weakening
+- Oracle miss tonight → AI sector broad selloff risk
+- Alpaca API still blocked → CANNOT execute any trades until network policy fixed (7+ months)
+- Nscale halted Anthropic data center construction — weighs on AI infra names
+
+### Decision
+**HOLD** — API blockage prevents any execution. Even if restored: patience warranted given elevated VIX, 2 consecutive down weeks, and central bank cluster (ECB/BoE/BoJ) this week. Watch Oracle print tonight. Max 1 new trade this week (budget: 3/week; burn only if A+ setup post-Oracle).
+
