@@ -235,3 +235,62 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-15 — Pre-Market Research
+
+### Account Snapshot
+- **Status:** BLOCKED — Alpaca API (paper-api.alpaca.markets) still rejected 403 by cloud session egress proxy
+- Equity/Cash/Positions: UNKNOWN (persistent network policy block since 2026-05-14)
+- Last known state: ~$100,000 cash, positions unknown (SLB order attempted 2026-05-15, fill unconfirmed)
+- Action required: Whitelist paper-api.alpaca.markets in cloud session network policy
+
+### Market Context (via WebSearch — Perplexity blocked)
+- **WTI:** ~$76.60–77.55 | **Brent:** ~$83.45–84.68
+  - Pressured by IEA 2027 supply surplus forecast (+2.5M bpd); Hormuz tensions provide floor
+- **S&P 500 Futures:** +0.2% to +0.88% premarket (recovering after prior week -3.2% SPX / -2.5% NDX)
+  - Tailwind: Oracle strong Q2 beat (EPS $2.04 vs $1.89 est; Rev $22.1B vs $21.32B est) → ORCL +2.9% pre-mkt
+  - Headwind: NVDA -3.1% Monday on China chip shipment disruption; AI infra financing concerns
+- **VIX:** ~22–25 (up ~50% YTD) — elevated fear, market on edge
+- **Today's calendar (8:30 AM ET):** November PPI (consensus: -0.2% MoM, +5.9% YoY vs +0.3% prior)
+  - Fed speakers: Bowman 7am/10am ET, Williams 1:15pm ET
+  - ADP weekly jobs change (prior: +9.0K)
+- **FOMC:** Last decision Dec 9; Fed funds target 4.00–4.25%
+- **Pre-mkt earnings BMO (Dec 15):** EHang (EH), Organigram (OGI), Vince Holding (VNCE), Ark Restaurants (ARKR) — all small-cap, non-actionable
+
+### Sector Momentum (YTD 2026)
+| Sector | YTD Return |
+|--------|-----------|
+| Energy (XLE) | +30–42% — #1 |
+| Consumer Staples (XLP) | +18.7% |
+| Health Care (XLV) | +15.9% |
+| Info Technology (XLK) | mixed / flat-negative (conflicting data) |
+| Communication Services | ~-14.3% — laggard |
+- S&P 500 broad: ~+2% YTD; 63% of constituents positive
+
+### Trade Ideas
+1. **ORCL (Oracle)** — Q2 beat strong; cloud/AI backlog growing; stock +2.9% pre-mkt
+   - Entry: ~$215–218 (wait for open consolidation); Stop: -10% (~$196); Target: $250–260 (R:R ~2:1)
+   - Risk: Tech sector lagging YTD; macro headwinds from AI spend scrutiny; VIX elevated
+2. **XOM (ExxonMobil)** — Energy #1 sector; WTI $77 w/ Hormuz floor; dividend support
+   - Entry: pullback to $125–127; Stop: -10% (~$113); Target: $148–155 (R:R ~2.5:1)
+   - Risk: 2027 oversupply narrative; crude may fade if geopolitical premium compresses
+3. **LLY (Eli Lilly)** — Healthcare sector #3 YTD; GLP-1 secular growth; defensive in volatile tape
+   - Entry: ~$850–870; Stop: -10% (~$765); Target: $1,000+ (R:R ~2:1)
+   - Risk: Drug pricing policy risk; high multiple; broad market volatility
+
+### Risk Factors (Today)
+- VIX ~22-25: elevated — wait for PPI reaction before entering anything
+- PPI release 8:30 AM ET: hot print could spike yields and hit risk assets
+- Fed speakers (3 today): any hawkish surprise = sell-off
+- NVDA/chip trade uncertainty weighing on tech breadth
+- Alpaca API blocked: cannot confirm current positions or enter/modify orders programmatically
+
+### Decision
+**HOLD** — Default to patience. Rationale:
+- Cannot confirm account positions (API blocked); risk of double-buying unknown
+- VIX elevated; PPI data pending at open
+- ORCL idea is actionable IF PPI is benign and stock consolidates above $215 — monitor for manual trade
+- Energy thesis intact (XOM) but needs manual execution; note for next session
+
