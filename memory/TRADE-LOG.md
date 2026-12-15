@@ -54,3 +54,12 @@ No `.env` file found in project root. API credentials unavailable; stop placemen
 - data.alpaca.markets
 - api.clickup.com
 - api.perplexity.ai
+
+## 2026-12-15 — EOD Snapshot (Day ~152, Tuesday)
+**Portfolio:** N/A | **Cash:** N/A | **Day P&L:** N/A | **Phase P&L:** N/A
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Alpaca API and ClickUp API both remain blocked by cloud session egress proxy (HTTP 403 on paper-api.alpaca.markets and api.clickup.com). This issue has persisted since the first scheduled run on 2026-05-14. No live account data could be retrieved; no trades could be placed or confirmed. Last confirmed equity: $100,000 cash (Day 0, 2026-05-13). The challenge is effectively paused until the network allowlist is updated. Required: add paper-api.alpaca.markets, data.alpaca.markets, api.clickup.com, and api.perplexity.ai to this cloud session's outbound network policy.
