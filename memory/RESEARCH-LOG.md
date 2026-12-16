@@ -235,3 +235,28 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-16 — Market-Open (Blocked)
+
+### Account
+- Equity: UNAVAILABLE — Alpaca API 403 proxy block (paper-api.alpaca.markets not allowed)
+- Cash: UNKNOWN
+- Buying power: UNKNOWN
+- Daytrade count: UNKNOWN
+- Open positions: UNKNOWN
+
+### Market Context
+- All trading APIs blocked (Alpaca, ClickUp, Perplexity) — cloud session network policy
+- Cannot retrieve live quotes, positions, or account data
+
+### Trade Ideas
+- N/A — no data available; no entries possible
+
+### Risk Factors
+- CRITICAL: Cloud session network policy has blocked all trading APIs since 2026-05-14 (7+ months)
+- No trades can be placed, monitored, or stopped remotely
+
+### Decision
+HOLD — APIs blocked. Workflow non-functional. Manual action required: add paper-api.alpaca.markets, api.clickup.com, api.perplexity.ai to cloud session network allowlist at https://code.claude.com/docs/en/claude-code-on-the-web
