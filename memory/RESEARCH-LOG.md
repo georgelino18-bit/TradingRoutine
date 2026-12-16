@@ -235,3 +235,70 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-16 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** UNAVAILABLE — Alpaca API egress 403 (paper-api.alpaca.markets blocked; persistent since 2026-05-14)
+- **Cash:** ~$100,000 estimated (last confirmed Day 0; SLB order 2026-05-15 unconfirmed)
+- **Positions:** UNKNOWN (API blocked)
+- **Buying Power:** UNKNOWN
+- **Daytrade Count:** UNKNOWN
+- **Note:** Perplexity API also blocked (api.perplexity.ai 403); all market data via WebSearch fallback
+
+### Market Context
+
+| Item | Level | Note |
+|------|-------|------|
+| WTI Crude | ~$75.50 | 4-month low; -11.5% last month; supply surplus |
+| Brent Crude | ~$84.68 | Spread ~$7.26 vs WTI |
+| S&P 500 (prev close) | 6,984.58 | Below 7,000; lowest since April; -1.15% Mon |
+| S&P 500 Futures | ~6,965 | Little changed overnight (+0.08%) |
+| VIX | ~24.6–24.9 | Elevated; risk-off |
+| Fed Funds Rate | 4.00–4.25% | Hiked Dec 9; Warsh hawkish; 85% Jan hike probability |
+| CPI (Nov) | ~3.7% YoY | Sticky; already released Dec 10 |
+| PPI (Nov) | -0.1% m/m | Released Dec 15; core PPI +0.4% (2x expected) |
+
+**Today's calendar:** Retail Sales (Nov) 8:30 ET; Empire State survey; PMIs flash; NAHB housing index  
+**Earnings pre-open:** JBL (Jabil, $4.05 EPS est / $11.01B rev), ABM Industries, TTC (Toro)  
+**Earnings after-close:** LEN (Lennar)  
+**This week:** ECB Dec 17; Micron (MU) earnings Dec 17; BoJ Dec 18; PCE Dec 23
+
+### Sector Momentum (YTD)
+| Sector | YTD | Status |
+|--------|-----|--------|
+| Energy (XLE) | +30–39% | Leader YTD but oil sliding; watch closely |
+| Health Care (XLV) | +27–28% | Strong |
+| Industrials (XLI) | +~20% | Solid |
+| Info Technology (XLK) | +20–25% | AI capex intact |
+| Consumer Staples (XLP) | +~20% | Defensive bid |
+| Communication Services (XLC) | -10 to -13% | Worst sector; avoid |
+| REITs | Lagging | Fed hike headwind |
+| Utilities | Lagging | Fed hike headwind |
+
+### SLB Update
+- Last known order: 340sh market buy submitted 2026-05-15 (unconfirmed due to API blockage)
+- Price ~$46–48 (52-wk range $31.11–$52.40); near recent lows
+- Q3 2026 results out; new Venezuela contracts (Chevron JV) Dec 8
+- Oil slide to $75.50 = headwind for oilfield services thesis
+
+### Trade Ideas
+
+1. **JBL (Jabil)** — AI hardware/electronics mfg; reports pre-market today ($4.05 est). If beat + strong AI server/HBM guidance → gap-up reaction could be entry. Wait for open print. Stop 10% below reaction low; target +15–20%. Size ≤20%. Watch at open.
+2. **MU (Micron)** — Reports Thu Dec 17 after close. HBM/AI cycle thesis intact. DO NOT enter before binary. If strong guidance Thu night → evaluate Fri morning gap-up entry. R:R must be ≥2:1.
+3. **XLV / HC names** — Healthcare defensive; momentum intact. Needs specific stock catalyst; monitor for setup.
+
+### Risk Factors
+- Fed hiking path: 85% Jan hike probability; Warsh hawkish; real rates rising
+- Core PPI +0.4% (Dec 15) = inflation not tamed; risk-off bias
+- S&P below 7,000 / VIX ~25 = defensive posture warranted
+- Oil -11.5% last month: energy thesis weakening; avoid new energy entries
+- SLB position status unknown (API blocked); manual check required
+- Alpaca API + ClickUp API both blocked in cloud environment since May 2026
+- MU binary Dec 17; Lennar binary tonight — no entries before resolution
+
+### Decision
+**HOLD** — Risk environment elevated (VIX ~25, Fed hiking, S&P below 7,000, oil sliding). No confirmed positions to manage. API access remains blocked; cannot place or verify orders. Watch JBL reaction at open for potential entry. Patience > activity.
+
