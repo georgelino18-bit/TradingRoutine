@@ -235,3 +235,27 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-17 — Market-Open Run (Automated)
+
+### Account
+- Equity: UNAVAILABLE — Alpaca API 403 (cloud session network policy blocks paper-api.alpaca.markets)
+- Cash: UNKNOWN
+- Positions: UNKNOWN
+- Daytrade count: UNKNOWN
+
+### Market Context
+- APIs BLOCKED — no data retrievable (Alpaca, ClickUp both 403)
+- Last known state: Day 0 baseline $100,000 cash, 0 confirmed positions (SLB order submitted 2026-05-15 — status unconfirmed)
+
+### Trade Ideas
+- NONE — cannot validate R:R, account state, or position count without API access
+
+### Risk Factors
+- Persistent egress proxy blockage since 2026-05-14 (7+ months)
+- SLB order from 2026-05-15 status unconfirmed — may be open, filled, or expired
+
+### Decision
+NO ACTION — Alpaca API and ClickUp API both returning 403. Cannot place trades, check positions, or notify. Requires network allowlist fix.
