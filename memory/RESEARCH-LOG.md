@@ -235,3 +235,58 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-17 — Pre-market Research (WebSearch fallback — Alpaca + Perplexity APIs blocked 403)
+
+### Account
+- Equity: UNAVAILABLE — Alpaca API 403 persists (paper-api.alpaca.markets blocked by cloud session egress policy)
+- Cash: UNKNOWN — cannot retrieve; last confirmed state May 2026 ~$100,000, SLB order placed May 15 (fill unconfirmed)
+- Buying power: UNKNOWN
+- Daytrade count: UNKNOWN
+- NOTE: SLB order (340 sh market buy, May 15 2026) status unknown — API never accessible to confirm fill. If filled, current price ~$46-48 is well below original $57 entry thesis — potential loser at -7% threshold.
+
+### Market Context
+- WTI / Brent: WTI ~$78/bbl | Brent ~$85-87/bbl — rebounding ~3%+ from Dec 15 lows after Gulf tanker attacks renewed supply fears + unexpected US crude inventory draw
+- S&P 500: Closed Dec 16 ~6,974 (+1.17%), ending 5-day losing streak; Dec 17 futures +1.27% at ~7,122 as of 5AM ET; index -5% MTD
+- VIX: ~24-25 range (elevated; long-run avg ~19.4; eased from ~25.4 prior session)
+- Today's catalysts:
+  - MU (Micron) earnings AFTER CLOSE: Consensus EPS ~$38.49, Rev ~$62B; AI/HBM cycle — DO NOT enter before binary
+  - NKE (Nike) earnings after close: EPS est $0.39, Rev $11.1B
+  - ECB rate decision 8:15 AM ET — possible quarter-point hike
+  - Bank of England decision ~noon UK time
+  - US housing starts (Nov) release today
+  - FOMC: Last hike Dec 8-9 to 4.00-4.25%; next meeting Jan 27, 2027
+  - 10-yr Treasury yield ~4.93% — hawkish headwind
+- Earnings before open Dec 17: CTAS (Cintas), ACN (Accenture), GIS (General Mills), KMX (CarMax), FDS (FactSet), FCEL (FuelCell Energy)
+- Sector momentum YTD:
+  - Leader: Energy (XLE) +29.9-38.9% (Gulf supply disruption, elevated oil)
+  - Consumer Staples +15.3% | Health Care +15.0% | Real Estate +10.4%
+  - Technology +4-6% (semis -22-23% from Oct peak, now recovering)
+  - Lagging: Communication Services (XLC) -9.7 to -14.3% | Consumer Discretionary -1 to -5%
+
+### SLB Watch (held position — unconfirmed)
+- SLB Dec 4 ~$48.43 | Dec 10 ~$46.58 (down 4.2% that session)
+- Original entry thesis ~$57, target $63-71 — if filled, unrealized ~-18% (far past -7% stop rule)
+- New Venezuela contracts Dec 8 (Chevron JVs); energy sector intact but SLB lagging
+- CRITICAL: If SLB filled May 15, must cut immediately — stop rule violated at current prices
+
+### Trade Ideas
+1. **MU** — AI/HBM memory cycle; reports tonight. MU + AMD reclaimed 200-day SMA on volume Dec 15. Enter post-reaction ONLY IF gap-up tomorrow confirms beat + strong FY27 guidance. Stop 10% below reaction low, target +15%, R:R ≥2:1. Size ≤20%.
+
+2. **Energy (XLE/XOM/CVX)** — Gulf tanker attacks + inventory draw = fresh supply catalyst. WTI $78+, XLE +30% YTD sector leader. Entry if WTI stabilizes above $80 and morning vol clears. Stop 10% below, target +15%, R:R ~2:1.
+
+3. **NVDA** — Premarket +5%; AI capex cycle; semis recovering. Entry only if confirms above 200-day SMA with volume and R:R ≥2:1 — verify levels once API accessible.
+
+### Risk Factors
+- Alpaca + Perplexity + ClickUp APIs all blocked — CANNOT place, verify or manage orders
+- SLB (if filled) ~-18% unrealized — stop rule violation, requires immediate cut
+- VIX ~24 elevated; 10-yr yield ~4.93% hawkish headwind
+- MU/NKE binary tonight — no exposure through earnings
+- ECB/BoE decisions today could spike rate volatility
+- S&P -5% MTD; gamma squeeze risk below key levels
+
+### Decision
+HOLD / NO ACTION — API blockage prevents all order management. SLB (if filled) must be cut at open — far past -7% stop. No new entries until (1) paper-api.alpaca.markets whitelisted and (2) MU binary resolves tonight.
+⚠ URGENT: Whitelist paper-api.alpaca.markets, api.perplexity.ai, api.clickup.com in cloud session network settings.
