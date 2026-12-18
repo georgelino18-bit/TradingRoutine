@@ -158,3 +158,52 @@ Template for each entry:
 
 ### Overall Grade: D
 *Execution: F (API blocked week 10). Discipline: A. Research: N/A (WebSearch only). Cash technically outperformed S&P this week (+0.70% relative) but by luck, not skill. Grade unchanged from Week 1 — same root cause, same outcome.*
+
+---
+
+## Week ending 2026-12-18
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | UNKNOWN (API 403; last known $100,000.00) |
+| Ending portfolio | UNKNOWN (API 403) |
+| Week return | UNKNOWN |
+| S&P 500 week | UNAVAILABLE (Perplexity 403) |
+| Bot vs S&P | N/A |
+| Trades | UNKNOWN (no log entries this week) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No data; Alpaca blocked |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | UNKNOWN (SLB 340sh order from 2026-05-15 unverified) |
+
+### What Worked
+- Discipline: no unauthorized or blind trades attempted
+- Failure detected immediately; logged instead of fabricated
+
+### What Didn't Work
+- paper-api.alpaca.markets, api.perplexity.ai blocked by cloud egress proxy (403) — 7 months unresolved
+- No week metrics computable; no stop/position verification possible
+- Possible unmanaged SLB position with no confirmed trailing stop
+
+### Key Lessons
+- Egress allowlist is the single point of failure; no strategy work matters until fixed
+- Last log entry is 2026-10-29 — routine runs are not even producing logs
+
+### Adjustments for Next Week
+- PRIORITY 1: add paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com to the cloud environment network allowlist
+- Once restored: check positions, verify SLB order 6c529f05-19c5-4078-ba9d-9fb42bc7ee15 and its stop
+- No strategy rule changes (no data to justify)
+
+### Overall Grade: F
+*Execution: F (blocked). Discipline: A. No measurable performance.*
