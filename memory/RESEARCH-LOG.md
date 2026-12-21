@@ -235,3 +235,22 @@ NO ACTION — zero positions, API inaccessible. Stand by for AMAT post-earnings 
 
 ### Decision
 NO ACTION — persistent API blockage. All workflows are non-functional in this cloud environment until network policy is updated.
+
+---
+
+## 2026-12-21 — Pre-Market Research
+
+### Account
+- UNAVAILABLE — Alpaca 403 (egress proxy blocks paper-api.alpaca.markets)
+
+### Market Context
+- UNAVAILABLE — Perplexity 403 (api.perplexity.ai blocked); ClickUp 403 too. WebSearch fallback not attempted.
+
+### Trade Ideas
+- None — no data, no basis for entries.
+
+### Risk Factors
+- Unknown positions/stops state; can't verify GTC trailing stops.
+
+### Decision
+HOLD — no action. Fix: allowlist paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com in the cloud environment network policy.
