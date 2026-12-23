@@ -254,3 +254,22 @@ NO ACTION — persistent API blockage. All workflows are non-functional in this 
 
 ### Decision
 HOLD — no trades. Fix: add paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com to the environment network allowlist.
+
+---
+
+## 2026-12-23 — Pre-Market Research
+
+### Account
+- UNAVAILABLE — paper-api.alpaca.markets blocked (proxy 403, host not in session allowlist)
+
+### Market Context
+- UNAVAILABLE — api.perplexity.ai blocked (403). No WebSearch fallback (no account state to act on).
+
+### Trade Ideas
+- None — no account/position data, no live prices.
+
+### Risk Factors
+- Open positions/stops unverifiable. Unknown whether GTC trailing stops exist. Blocked 2 days running (also 12-22).
+
+### Decision
+HOLD — no trades. Fix: allowlist paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com.
