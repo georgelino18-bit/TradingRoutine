@@ -158,3 +158,49 @@ Template for each entry:
 
 ### Overall Grade: D
 *Execution: F (API blocked week 10). Discipline: A. Research: N/A (WebSearch only). Cash technically outperformed S&P this week (+0.70% relative) but by luck, not skill. Grade unchanged from Week 1 — same root cause, same outcome.*
+
+---
+
+## Week ending 2026-12-25
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | UNKNOWN (API 403) |
+| Ending portfolio | UNKNOWN (API 403) |
+| Week return | UNKNOWN |
+| S&P 500 week | UNKNOWN (Perplexity 403) |
+| Bot vs S&P | UNKNOWN |
+| Trades | 0 (W:0 / L:0 / open:?) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades; API blocked |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | UNVERIFIED |
+
+### What Worked
+- Discipline: no trades attempted blind
+
+### What Didn't Work
+- paper-api.alpaca.markets, api.perplexity.ai, api.clickup.com all 403 (egress allowlist)
+- Pre-market 12-22/23/24 all blocked; no positions/stops verifiable
+- ClickUp alert also failed (logged to DAILY-SUMMARY.md)
+
+### Key Lessons
+- Same root cause since 2026-05-14; nothing changes until env allowlist is fixed
+
+### Adjustments for Next Week
+- Add to environment network allowlist: paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com
+- If restored: verify any open positions/GTC trailing stops first (incl. SLB order 6c529f05...)
+
+### Overall Grade: F
+*Execution blocked by infrastructure; no data to grade performance.*
