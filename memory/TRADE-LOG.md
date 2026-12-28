@@ -54,3 +54,15 @@ No `.env` file found in project root. API credentials unavailable; stop placemen
 - data.alpaca.markets
 - api.clickup.com
 - api.perplexity.ai
+
+---
+
+## 2026-12-28 — Midday Scan (17:08 UTC)
+**Status:** BLOCKED — paper-api.alpaca.markets returns 403 (proxy: host not in session allowlist)
+
+| Action | Status |
+|--------|--------|
+| Pull positions/orders | FAILED (403) |
+| -7% cut / stop tighten / thesis check | SKIPPED (no data) |
+
+**Fix:** allowlist paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com. Blocked since 2026-05-14.
