@@ -54,3 +54,12 @@ No `.env` file found in project root. API credentials unavailable; stop placemen
 - data.alpaca.markets
 - api.clickup.com
 - api.perplexity.ai
+
+## 2026-12-28 — EOD Snapshot (Monday)
+**Portfolio:** N/A | **Cash:** N/A | **Day P&L:** N/A | **Phase P&L:** N/A
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Alpaca and ClickUp both returned 403 (egress proxy allowlist). No account data, no ClickUp message sent. Positions/stops unverified. Allowlist needed: paper-api.alpaca.markets, data.alpaca.markets, api.clickup.com, api.perplexity.ai.
