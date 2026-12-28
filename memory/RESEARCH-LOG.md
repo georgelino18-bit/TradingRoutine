@@ -292,3 +292,22 @@ HOLD — no trades. Fix: allowlist paper-api.alpaca.markets, data.alpaca.markets
 
 ### Decision
 HOLD — no trades. Fix: allowlist paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com.
+
+---
+
+## 2026-12-28 — Pre-Market Research
+
+### Account
+- UNAVAILABLE — paper-api.alpaca.markets blocked (proxy 403, host not in session allowlist)
+
+### Market Context
+- UNAVAILABLE — api.perplexity.ai blocked (403). ClickUp also blocked. No WebSearch fallback (no account state to act on).
+
+### Trade Ideas
+- None — no account/position data, no live prices.
+
+### Risk Factors
+- Open positions/stops unverifiable. Blocked 5 trading days running (12-22 → 12-28 incl. holiday week).
+
+### Decision
+HOLD — no trades. Fix: allowlist paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com.
