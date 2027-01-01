@@ -158,3 +158,24 @@ Template for each entry:
 
 ### Overall Grade: D
 *Execution: F (API blocked week 10). Discipline: A. Research: N/A (WebSearch only). Cash technically outperformed S&P this week (+0.70% relative) but by luck, not skill. Grade unchanged from Week 1 — same root cause, same outcome.*
+
+---
+
+## Week ending 2027-01-01
+
+**Status:** BLOCKED — Alpaca, ClickUp, Perplexity all return proxy 403 (hosts not in session allowlist). No account/positions data; no S&P figure. No metrics computed.
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Portfolio | Unknown (assumed $100,000 cash) |
+| Week return | N/A |
+| S&P 500 week | N/A |
+| Trades | 0 confirmed |
+
+### Adjustments for Next Week
+- PRIORITY 1 (~33 weeks): allowlist paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com in cloud env network policy.
+- Verify SLB order 6c529f05... status once API works.
+
+### Overall Grade: D
+*Same root cause as every week since 2026-05-14. Discipline intact; execution nil.*
