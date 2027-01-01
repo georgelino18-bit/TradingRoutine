@@ -64,3 +64,8 @@ No `.env` file found in project root. API credentials unavailable; stop placemen
 
 ## 2026-12-30 — Midday Scan
 **Status:** BLOCKED — paper-api.alpaca.markets returns proxy 403 (host not in session allowlist). No positions/orders data; no actions taken. Stops unverifiable. Fix: allowlist paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com.
+
+---
+
+## 2027-01-01 — Midday Scan
+**Status:** BLOCKED — paper-api.alpaca.markets returns proxy 403 (host not in session allowlist). No positions/orders data; no actions taken. Stops unverifiable. Fix: allowlist paper-api.alpaca.markets, data.alpaca.markets, api.perplexity.ai, api.clickup.com.
